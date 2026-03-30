@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 论文阅读助手（read_paper）
 
 面向 **Windows** 的桌面应用：使用 **OpenAI 兼容接口** 调用多个大模型，对 **PDF 论文** 做并行分析与总结，或对 **Office/纯文本类文档** 做多模型校对与修订批注。
@@ -91,3 +92,7 @@ read_paper/
 ## 许可证
 
 本项目采用 [MIT License](LICENSE)（见仓库根目录 `LICENSE`）。
+=======
+# Read_paper_or_Check_word
+读论文或校验文章
+>>>>>>> e6ce8ae47fee4ec952c6128863a6108e562cebe0
