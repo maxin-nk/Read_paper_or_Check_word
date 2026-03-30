@@ -4,6 +4,8 @@
 
 界面基于 **CustomTkinter**，配置与账户数据保存在本机用户目录。
 
+**源码仓库**：[github.com/maxin-nk/Read_paper_or_Check_word](https://github.com/maxin-nk/Read_paper_or_Check_word)
+
 ## 功能概览
 
 | 任务类型 | 说明 |
@@ -88,4 +90,4 @@ read_paper/
 
 ## 许可证
 
-若仓库未包含 `LICENSE` 文件，使用前请自行补充授权说明。
+本项目采用 [MIT License](LICENSE)（见仓库根目录 `LICENSE`）。
